@@ -1,12 +1,18 @@
+<div align="center">
+
+<img src="https://leftfieldaudioworks.github.io/waveparade/icon.png" width="128" alt="">
+
 # Waveparade
 
-A free Mac app that measures video and sound. Open a file, a live stream or a video playing in your browser, and see its brightness, color and loudness as it plays.
+Scopes, meters and stream checks in one Mac app.
+
+**[Download](https://github.com/leftfieldaudioworks/waveparade/releases/latest)** · [Website](https://leftfieldaudioworks.github.io/waveparade/) · [Getting started](https://leftfieldaudioworks.github.io/waveparade/guides/getting-started) · [Manual](https://leftfieldaudioworks.github.io/waveparade/manual/)
+
+[![Latest version](https://img.shields.io/github/v/release/leftfieldaudioworks/waveparade?label=version&color=c8453d)](https://github.com/leftfieldaudioworks/waveparade/releases/latest) ![macOS 26 or later](https://img.shields.io/badge/macOS-26%2B-3c8f4a) ![Apple silicon](https://img.shields.io/badge/Mac-Apple%20silicon-3f66d6)
 
 ![Waveparade showing a lake at dusk next to scopes for its brightness, color and sound](https://leftfieldaudioworks.github.io/waveparade/screenshots/overview.png)
 
-### [Download for Mac](https://github.com/leftfieldaudioworks/waveparade/releases/latest)
-
-You need a Mac with Apple silicon (M1 or later) and macOS 26.
+</div>
 
 ## What you can do
 
@@ -21,6 +27,8 @@ You need a Mac with Apple silicon (M1 or later) and macOS 26.
 The app can't measure copy-protected video, such as most films and series on streaming services.
 
 ## Install
+
+You need a Mac with Apple silicon (M1 or later) and macOS 26.
 
 1. [Download the latest version](https://github.com/leftfieldaudioworks/waveparade/releases/latest), the file that ends in `.dmg`, and open it.
 2. Drag **Waveparade** to **Applications**.
