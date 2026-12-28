@@ -18,6 +18,7 @@ Scopes, meters and stream checks in one Mac app.
 
 - **Check the picture.** See whether it is too dark, too bright or off in color, on the same kinds of scopes editors and colorists use.
 - **Check the sound.** See how loud each channel is, and compare the whole program with the loudness a broadcaster or platform asks for.
+- **Check the captions.** Read closed captions and subtitles in a list or over the picture, and see if they stop.
 - **Measure a video in your browser.** Click a button in Safari, Chrome, Edge or Brave, and the app reads the video the site sends, such as one from YouTube, Plex or Jellyfin.
 - **Measure your editing app.** Get the finished picture straight from Premiere Pro, or draw a box over the viewer in Final Cut Pro or anything else on screen.
 - **Measure inside your music app.** Put the loudness and level meters on a track in Logic Pro or Final Cut Pro.

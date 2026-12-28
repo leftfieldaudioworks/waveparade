@@ -14,6 +14,15 @@ download. Nothing here limits your rights under those licenses. In particular,
 you may replace those libraries with changed versions, and reverse engineer
 Waveparade to debug such changes.
 
+Waveparade can work with NDI(R), a registered trademark of Vizrt NDI AB. The
+NDI software isn't part of Waveparade. It is copyright Vizrt NDI AB, and has
+its own license. You may not change it, reverse engineer, decompile or
+disassemble it or its protocols, get around its technical limits, or remove its
+notices. You may not export it against the export laws of the United States.
+VIZRT NDI AB AND ITS LICENSORS GIVE NO WARRANTY FOR IT AND, TO THE EXTENT THE
+LAW ALLOWS, ARE NOT LIABLE FOR ANY DAMAGES, DIRECT OR INDIRECT, THAT ARISE FROM
+USING IT WITH WAVEPARADE.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED. TO THE EXTENT THE LAW ALLOWS, LEFTFIELD AUDIOWORKS IS NOT LIABLE FOR
 ANY DAMAGES THAT ARISE FROM USING IT.

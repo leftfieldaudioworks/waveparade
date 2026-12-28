@@ -2,6 +2,30 @@
 
 What people using the app will notice, newest first. Versions before 0.8 aren't listed.
 
+## 0.12
+
+- New **Stream History** panel, with how much is loaded ahead, how evenly packets arrive, what got lost, and the bit rates of the stream, the picture and the sound on one time line. A change of size or channels is marked. The new **Stream Health** layout shows it above the **Event Log**.
+- New **Captions** panel, which shows closed captions (CEA-608 and CEA-708), teletext and subtitles, with a list of everything that was said. **Captions** on the picture lays them over the video. A new lamp and the **Event Log** tell when captions stop.
+- Opens subtitle files: SRT, WebVTT, ASS, SMI and SCC. One with the video’s name opens by itself. For others, choose **File > Open Subtitles…** or drop them on the window.
+- New **Ancillary Data** panel, which shows what travels beside a studio picture, from ST 2110-40, MXF files and transport streams: picture format, payload ID, timecode, SCTE-104 cues, HDR metadata and captions, with every byte. Mark what has to be there, and a lamp and the **Event Log** tell when it’s missing.
+- New **Arrival Gaps** panel, which counts how many packets came after which wait. One late packet among thousands still shows.
+- **Stream History** and **Transport Stream** say whether a fixed bit rate really stays fixed, how far it was off, and when it first missed.
+- Opens DASH streams: addresses and files that end in `.mpd`, recorded or live. Choose their quality below the scopes, as with HLS.
+- Opens SRT streams, also encrypted ones. The app can call the sender, or wait for the sender to call. OBS can stream straight to it.
+- Receives NDI®, at up to 16 bits and with HDR. **Open Stream** lists the sources on your network once NDI's free library is installed.
+- A copy-protected file or stream says so. Its picture used to be noise.
+- ST 2110 video at 50 and 60 frames a second with sound shows every picture. A quarter of them or more used to be left out.
+- Standard-definition ProRes and other QuickTime video has its right shape. It used to be about 10% too wide.
+- In a small window, the lamps below the scopes keep words for the gravest fault, and a number stands for the others. They used to shrink to marks that all looked alike. The **Event Log** shows what happened in full, also in a narrow panel.
+- Times in the **Event Log** and **Transport Stream** stay right when the clock of a transport stream starts over, every 26.5 hours.
+- **Bit Rate** and **Packet List** also work for a transport stream inside a packet capture. They used to say **No packets yet**.
+- A live stream keeps its pace while the display sleeps. It used to fall further and further behind.
+- A broken sample in a file with floating-point sound counts as silence. It used to stop the loudness, or leave a meter at **inf**.
+- Sound with fewer than 3,364 samples a second has a loudness. It used to be infinite.
+- **Audio Levels** stays readable with 24 channels and more in a narrow panel: one line gives the highest peak and its channel. The **Stereo Field** also shows sound far over full level, which fell outside the panel.
+- The smallest panels leave out numbers and names that would lie on each other.
+- **Saved. Show in Finder** goes away when you open another source.
+
 ## 0.11
 
 - New **Timeline** panel, which shows light in nits, the waveform in brightness or RGB, black edges, sound, loudness and small pictures along the whole program. It fills as the program plays. Choose its rows, and click a place to go there. **Timeline** in the **Layout** window opens it below the picture.
