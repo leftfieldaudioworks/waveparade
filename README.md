@@ -10,7 +10,7 @@ Scopes, meters and stream checks in one Mac app.
 
 [![Latest version](https://img.shields.io/github/v/release/leftfieldaudioworks/waveparade?label=version&color=c8453d)](https://github.com/leftfieldaudioworks/waveparade/releases/latest) ![macOS 26 or later](https://img.shields.io/badge/macOS-26%2B-3c8f4a) ![Apple silicon](https://img.shields.io/badge/Mac-Apple%20silicon-3f66d6)
 
-![Waveparade showing a lake at dusk next to scopes for its brightness, color and sound](https://leftfieldaudioworks.github.io/waveparade/screenshots/overview.png)
+![Waveparade showing koi next to scopes for brightness, color and sound](https://leftfieldaudioworks.github.io/waveparade/screenshots/overview.png)
 
 </div>
 
@@ -42,9 +42,9 @@ Then open a video, or drag one onto the window. To measure videos in your browse
 ## Learn more
 
 - [Getting started](https://leftfieldaudioworks.github.io/waveparade/guides/getting-started): open your first video and find your way around
-- [Read the scopes](https://leftfieldaudioworks.github.io/waveparade/guides/scopes): what each one tells you
+- [Read the scopes](https://leftfieldaudioworks.github.io/waveparade/guides/scopes): what each one tells you, in pictures
 - [Manual](https://leftfieldaudioworks.github.io/waveparade/manual/): every panel, setting and number
-- [Fix a problem](https://leftfieldaudioworks.github.io/waveparade/guides/troubleshooting)
+- [Fix a problem](https://leftfieldaudioworks.github.io/waveparade/manual/troubleshooting)
 - [What's new](CHANGELOG.md)
 
 Found a bug, or missing something? [Open an issue](https://github.com/leftfieldaudioworks/waveparade/issues).

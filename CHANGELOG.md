@@ -2,6 +2,59 @@
 
 What people using the app will notice, newest first. Versions before 0.8 aren't listed.
 
+## 0.11
+
+- New **Timeline** panel, which shows light in nits, the waveform in brightness or RGB, black edges, sound, loudness and small pictures along the whole program. It fills as the program plays. Choose its rows, and click a place to go there. **Timeline** in the **Layout** window opens it below the picture.
+- **Focus** on the picture paints the sharp edges green, so you can see what's in focus.
+- **Frame Guides** on the picture: a frame such as 2.39:1 or 9:16 with the rest dimmed or black, safe areas, thirds and the center.
+- **Outline of the trace** draws a line along the top and bottom of a waveform or parade, from left to right. The **YCbCr Parade** has it too.
+- Right-click anywhere on a panel for its own settings, such as zoom, tilt, **Freeze** or the loudness standard, then **Change Panel To**, add and remove. It works in narrow panels too, where the title row has no room for them.
+- Drag over the **Histogram** to see how much of the picture lies within a range of levels, in nits for PQ.
+- The **Color Space** chart can compare the picture with DCI-P3, Adobe RGB, ACEScg or a color space of your own, and read a video as another color space than it states.
+- New **Channel Plot** panel, which sets two channels against each other: red, green, blue, Cb, Cr, brightness, hue or saturation. A box shows what stays valid.
+- A program that is too quiet for its loudness standard is blue everywhere. Its number used to be orange, the color of too loud beside it.
+- **Transport Stream** states the rule of each check, so a passed one no longer reads like a fault.
+- New **Timecode** panel, with the running timecode of a file, a stream or ST 2110-40 in large digits.
+- Keys for an Elgato Stream Deck: switch views, layouts and feeds, show Premiere Pro's picture, record, play, mute, and read the loudness on a key that turns red when it's too high. On models with dials, turn one to go frame by frame, change the volume or choose a view, layout or feed. Choose **Waveparade > Set Up Stream Deck…**.
+- New **Surround** panel, which shows each channel at the place of its speaker, with a second circle for ceiling speakers. A dot shows where most of the sound comes from.
+- **Frame Guides** can lay an image over the picture, such as a framing chart or a caption.
+- Your own views at the top of the window take the place of **Picture**, **Color**, **Sound** and **Network**. **+** adds one, up to nine, and a right-click renames, copies or removes one. Any panel goes in any view. ⌘1 to ⌘9 switch between them. A layout opens in the view on screen and no longer jumps to another. ⌃1 to ⌃9 are the first nine ready layouts everywhere.
+- Smooth edges in place of small stairs in the **Histogram**, the outline of a trace, a zoomed **Vectorscope**, the **Color Space** chart and the **Channel Plot**. The measured numbers are the same.
+- The playhead looks the same in the **Timeline**, in **Bit Rate** and below the scopes. While you drag it, it shows its time. You can drag it in **Bit Rate** too.
+- VoiceOver reads the panels that draw themselves: sound meters, loudness, spectrum, timeline, and the levels of the picture, waveforms and histogram.
+- The scopes take much less of the graphics processor, most of all with large pictures. On an M4 Pro, six panels now follow every picture of 8K video at 60 frames a second. Every pixel still counts.
+- A picture over 16,384 pixels wide or high shows a message. It used to close the app.
+- New layout **YouTube Video**, which shows the size, codec, bit rate and HDR details of what YouTube sends to your browser, with its picture and sound.
+- Very fast live streams, such as 8K at 60 frames a second, open every time and with their sound. Some used to fail with **There is no video or sound in this source**.
+- Open up to eight windows beside the main one, each with its own panels. Right-click a panel and choose **Move to New Window**, or press ⌘N. They open again where you left them, also on another display. The second display window moves to the display that is left when you unplug its own, and goes back later.
+- Lamps below the scopes show whether the stream is fine: whether it arrives, lost packets, stream checks, damaged pictures and the PTP clock. A yellow ring stays after a fault until you clear it.
+- New **Event Log** panel, which lists lost and late packets, stalls, failed checks, damaged pictures and changes of format, each with its time. Click one in a file to go there, and export the list as CSV or text.
+- Transport streams over UDP and RTP are also checked while playing is paused.
+- Workspaces keep every view and window under one name, with its panels, place and display. Save and open them in **Window > Workspace**, or press ⌥1 to ⌥9.
+- **Window > Add Panel** (⌘G) divides the largest panel, and there are arrangements with 12 and 16 panels.
+- Simpler shortcuts that one hand can press. Second display is ⌘D, **Feeds** ⌘F, **Keep on Top** ⌘T, **Capture Screen Area…** ⌘J, **Mute** ⌘U, **PTP Clock** ⌘Y, **Pause Packet Log** ⌘0 and **Remove Still** ⌘⌫. Your first nine feeds are ⇧⌥1 to ⇧⌥9. Their old shortcuts no longer work.
+- **+** and **×** show beside the panel’s name, so the slider and buttons at the right no longer move when you point at a panel. The hand shows only over a slider’s marker.
+- Remove a panel you added, and the panel beside it gets its old size back.
+- Videos filmed with an upright phone stand upright, mirrored ones too. They used to lie on their side.
+- Files from Sony cameras in MXF, such as XAVC, show their real levels. Black and white used to be off, because the video inside says full range and the file around it doesn’t.
+- When the app can’t read a file’s picture format, such as most camera raw, the picture panel says so. It used to stay black.
+- Opens **ProRes RAW** and ProRes RAW HQ, with the camera’s own white balance and colors, in Rec. 2020 and PQ.
+- Zoom the picture, the **Vectorscope** and the **Color Space** chart where you point: hold ⌘ and scroll, or pinch. Drag to move around, and click the label to go back.
+- Closing a source, or opening the next one, could end the app in rare cases. That is fixed.
+- New traces: single lines show better, and full areas keep their detail where they used to run into one flat tone. Brightness is a neutral gray, and in **RGB Overlay** three full channels no longer burn out to white. The measured levels are the same.
+- Scales have ticks like a ruler, brighter numbers and their unit.
+- **Range bars** beside waveforms and parades and below the histogram show the lowest, highest and average level of each channel at a glance.
+- The **Vectorscope** shows the limit of RGB as an outline with six corners, and the share of it that the most saturated color uses. The boxes for color bars leave their middle free, and the skin line has its name.
+- The **Histogram** draws red, green and blue as lines over a gray shape, so none hides another.
+- The sound meters have one color, and keep red for what is too loud. **Audio Levels** marks the peak limit of your loudness standard, and shows two channels on either side of their scale.
+- **Loudness** shows the loudness range as a bar, also without a standard.
+- **Stereo Field** has an outline that says which level it stands for.
+- Panels lie edge to edge on black, with a thin line between them, so graphs have more room. Beside its name, a panel says what it measures, such as **Rec. 709**.
+- **Bit Rate** shows its numbers in full. Those above 100 Mb/s were cut off.
+- **False Color** keeps shapes visible inside each color, and says how much of the picture has it.
+- **Zebra** draws fine amber lines, or teal ones around one level, with red across them over 100%. It says how much of the picture that is. The black stripes hid more of the picture.
+- The name of a file or video has a row of its own, so long ones fit. One that is too long is cut in the middle, so the version or date at its end stays. Your views stay visible in narrower windows.
+
 ## 0.10
 
 - An audio plugin (AUv3) with levels, loudness and true peak for music and editing apps. **Show in Waveparade** sends its sound to the app for the other scopes.
