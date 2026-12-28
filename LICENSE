@@ -1,0 +1,19 @@
+Waveparade
+Copyright (c) 2026 Leftfield Audioworks. All rights reserved.
+
+You may download Waveparade and use it free of charge, for personal and
+commercial work.
+
+You may not sell it, or give out changed copies of it, without written
+permission from Leftfield Audioworks.
+
+Waveparade uses FFmpeg, which is covered by the GNU Lesser General Public
+License, version 3, and other open source libraries. Their licenses are in the
+Licenses folder inside the app, and their source code is next to each
+download. Nothing here limits your rights under those licenses. In particular,
+you may replace those libraries with changed versions, and reverse engineer
+Waveparade to debug such changes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT THE LAW ALLOWS, LEFTFIELD AUDIOWORKS IS NOT LIABLE FOR
+ANY DAMAGES THAT ARISE FROM USING IT.
