@@ -22,6 +22,7 @@ Scopes, meters and stream checks in one Mac app.
 - **Measure a video in your browser.** Click a button in Safari, Chrome, Edge or Brave, and the app reads the video the site sends, such as one from YouTube, Plex or Jellyfin.
 - **Measure your editing app.** Get the finished picture straight from Premiere Pro, or draw a box over the viewer in Final Cut Pro or anything else on screen.
 - **Measure inside your music app.** Put the loudness and level meters on a track in Logic Pro or Final Cut Pro.
+- **Watch several sources at once.** Put up to nine streams or files side by side, and see when one turns black, freezes or falls silent.
 - **Record a stream.** Save it in its original quality.
 - **Look inside a file or stream.** Read its format, resolution and frame rate, and find errors in a broadcast stream.
 

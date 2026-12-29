@@ -2,6 +2,54 @@
 
 What people using the app will notice, newest first. Versions before 0.8 aren't listed.
 
+## 0.13
+
+- Notices a **black picture**, a **frozen picture** and **silence** that last 10 seconds, with a lamp, a row in the Event Log and a mark in Multiview. Right-click the Event Log to change the time or turn it off.
+- The **Feeds** window notices the same on each feed, and now shows the sound levels of transport streams too.
+- **Feeds** shows a small live picture of each feed, and the channel’s own name if the stream carries one. A new **Type** column says how it comes in and what is in it, such as Transport stream, UDP, with 1080p50 · H.264 · AAC. Rest the pointer on a row for a second to see a larger picture and all details.
+- Long numbers in **Feeds** are no longer cut off: 74,412 lost packets show as **74.4K**, and in full on the card with the details. The note of the **Packets** lamp says how many are lost in all while it goes on.
+- New **Multiview** window, which shows up to nine streams, NDI® sources or files side by side, each with its picture, waveform, vectorscope, sound levels and a lamp. Double-click one to open it in the main window. Choose **Window > Multiview**.
+- In **Multiview**, **Compare** measures by the sound how much later one source comes than another, and how much louder it is. Use it for your live stream: what you send, and what viewers get.
+- **Audio Levels** and **Surround** show loud parts in orange, and red over the limit of your loudness standard, or over −1 dB. A red tag beside the panel’s name says which channel is too loud, and later when it was. Right-click for other **Colors**, among them **Classic** and **Color-Blind Safe**, or set the levels yourself. The audio plugin’s meters have the new colors too.
+- **Surround** has seven new looks in place of the beams. Right-click and choose **Show As**: **Mirror**, **Wings**, **Unrolled**, **Twins**, **Walls**, **Star** or **Arcs**. It also shows where the sound was in the last 5 seconds. The new **Surround Mix** layout shows two looks side by side, and **Atmos Music** now has Surround too.
+- New **Phase Spectrum** panel, which compares two channels at each frequency, and says how much later one comes and whether one is upside down. The new **Phase Check** layout shows it with two stereo fields and the phase over time.
+- **Audio Levels** has other scales: **K-20**, **K-14** and **K-12**, and the **EBU**, **BBC**, **Nordic** and **DIN** peak programme meters with their own speeds. Right-click and choose **Scale**. New layouts **Mastering** and **PPM Desk**.
+- New **Audio Waveform** panel, which draws the last seconds of each channel, with a histogram of their levels. It says when tops were cut off, also if the sound was turned down afterward.
+- New **Test Tone** panel. Play a steady tone, and it measures THD+N, SINAD, harmonics, noise and crosstalk, or intermodulation with two tones. The new **Line-Up** layout shows it beside the scopes.
+- New **Lip Sync** panel, which measures how many milliseconds the sound comes before or after the picture, with a clip that flashes and beeps at once. It says whether that is within EBU R 37. Tried with test clips so far.
+- The **Spectrogram** has a **3D** view, with the spectrum of each moment as a line behind the last. Right-click and choose **Show As**.
+- New **On Set** layout, with a large picture, a waveform that warns outside 0–100%, a histogram and a vectorscope.
+- **Stereo Field** compares any two channels, such as the surrounds or a second language. Choose them from the menu at the top or by right-click.
+- **Timeline** has four looks: **Middle**, **Rows** as before, **Over** and **Strips**. Light and loudness can be drawn as a band, bars, lines or a trace, and the time can fold into up to four lines. Right-click to choose. A line at the top marks faults: black pictures, black edges, clipped sound, and sound that cancels out in mono.
+- Zoom the **Timeline** with ⌘-scroll, a pinch, ⌘+ and ⌘−, or ⌥-drag over a part. ⇧Z shows the whole program again.
+- New **Phase** row in the Timeline, and new layouts **Master Control** and **Long Program**.
+- **Audio Spectrum** shows **Third Octaves** and **Octaves** besides the curve, and **Mid and Side**, **Left and Right** or any one channel besides all of them. **Tilt** moved behind the sliders button. The **Sound** layout has a panel with third octaves.
+- **Waveform**, **RGB Overlay**, **RGB Parade**, **Histogram** and **Vectorscope** can show in red what lies outside the levels you allow, with a tag that says what it is and when it was. Right-click and choose **Warn Outside Limits**. The limits start at EBU R 103, and you can set your own, for all panels or for one. **Out of Range** in the picture goes by them too.
+- The layouts **TV Delivery** and **Commercials** turn these warnings on. The new **Two Limits** layout shows a picture against two sets of limits.
+- Opens **Blackmagic RAW** through Blackmagic’s own free plug-in for macOS. If the plug-in is installed but turned off, the app says where to turn it on.
+- The controls of **PTP Clock** stay at the top while no clock is heard. They used to sit in the middle of the window, with empty bands above and below.
+- Notes in empty panels fit the panel. In small ones they used to be cut off.
+- In a small window, the time and the length of a program no longer lie on each other. The length and the volume slider make room for the position. **Mute** stays.
+- With sound only, **Picture** says **No picture**. The info panel says when there is nothing to list yet, or when nothing matches the filter.
+- Fixed: after a file played to its end behind another window, the sound panels stayed empty.
+- Fixed: a sound file opened after a video still showed the video’s last picture and scopes.
+- Fixed: a right-click on the name of a view opened a menu of macOS. It now has **Rename View…**, **Copy View** and **Remove View**, as the manual says.
+- Fixed: a very narrow **Loudness** panel cut off the names of its rows. It now leaves out the units.
+- Fixed: with a live stream, the info panel open and a small window, the bar at the bottom broke **Live** into two lines and pushed the panels out of the window on the left.
+- A sender on another computer can use your Mac’s name instead of its number address for `udp://`, `rtp://` and `srt://` streams. Before, such a stream often didn’t arrive.
+- Says why a live stream keeps waiting for data: when it comes in slower than it plays, the picture, the **Arriving** lamp, **Feeds**, **Multiview** and the Event Log say **Too slow**, with a figure such as 19.7 of 25 fps.
+- Fixed: in interlaced video, **Out of Range** and the warnings mixed lines of both fields. Where something moved, they could mark legal colors or miss others.
+- Says **Wrong colors** beside a panel’s name if the video states a color matrix that the app can’t convert, such as ICtCp. Before, it guessed one and said nothing.
+- Fixed: in RGB video with BT.2020 colors, such as ST 2110 in RGB, brightness was worked out with the weights of BT.709. Colored parts showed too dark or too bright. Grey was right.
+- Fixed: a long gap in ST 2110 video, of more than 32,767 packets, was counted as few or no lost packets.
+- **Open Stream** says what to check when no NDI® source shows, with a link to the privacy settings where macOS may keep them away. If a source is there but sends nothing, the message says so.
+- The menu that says which channel is which has more layouts: **3.0**, **Quad**, **4.0**, **5.0**, **5.1.2**, **5.1.4**, **7.0**, **7.1.2**, **7.1.4** and **9.1.6**.
+- **Loudness** and **Surround** know quad. A back pair in the corners now counts like the front, as ITU-R BS.1770 asks, and no longer 1.5 dB more. If yours stands at the sides, choose **Quad (sides)**. Tried with test sound so far, not with a finished program.
+- Fixed: sound that comes without a speaker layout, such as ST 2110 and NDI®, moved the meters but could play silently. Files with more than two unnamed channels too. Tried with test sound so far, not with a real NDI® or ST 2110 source.
+- Fixed: **Loudness** counted the side channels of 7.1 sound 1.5 dB too low, and the back ones 1.5 dB too high, when the source names the sides **SDL** and **SDR**.
+- Fixed: **Transport Stream** showed a green mark when the program table or a program’s map never came at all.
+- **Transport Stream** also checks the checksums of the CAT, NIT, EIT and TOT tables, as TR 101 290 asks.
+
 ## 0.12
 
 - New **Stream History** panel, with how much is loaded ahead, how evenly packets arrive, what got lost, and the bit rates of the stream, the picture and the sound on one time line. A change of size or channels is marked. The new **Stream Health** layout shows it above the **Event Log**.
