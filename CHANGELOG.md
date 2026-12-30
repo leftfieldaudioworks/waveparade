@@ -2,6 +2,43 @@
 
 What people using the app will notice, newest first. Versions before 0.8 aren't listed.
 
+## 0.14
+
+- **Open Stream** stays still while NDI® sources appear. The **Open** button used to move away from the pointer.
+- Under **Recent**, NDI® sources show with their plain names, without %20, and each only once.
+- Fixed: sound from NDI® sources crackled, as each short block was played at the sender’s slightly uneven time. The blocks now follow on without a gap.
+- Fixed: in Safari, a live stream on Twitch froze when you clicked the browser button. The page now plays on.
+- Fixed: when a second web page took over, the app could miss its first data and stay on **Waiting for data…**, with the picture of the page before.
+- When a page’s video can’t be read, the app now says so, or says that it waits for the browser to play. The lamps **Arriving** and **Picture** stay gray until something comes, and a live stream no longer shows a length of thousands of years.
+- Fixed: some live streams on Twitch showed no picture or no sound, because they send every frame by itself, or name their sound as video. Pages that send both in one stream now have their own **Sound** part in the Info panel, and sound in recordings.
+- The browser button now also reads live streams on Twitch and Kick in Chrome and other Chromium browsers.
+- The browser button finds more players: those in frames that a page adds later, as with embedded videos, and those in closed parts of a page. The app shows the name and address of the page, not of the frame.
+- When a site refuses to give a video to the app, the app says so and points to **File > Capture Window…**. It used to show an error of the network.
+- Videos that the app opens by their address after a click on the browser button, as on Reddit, now show the page’s name instead of a long file address. The Info panel names the page and the browser, and the address no longer goes under **Recent**.
+- When an address can’t be opened, the message says why in plain words and shows the address, with a button to copy it. If a site refuses the pieces of a video, the message comes at once instead of after many seconds.
+- Fixed: in **Bit Rate**, **Average** and **Key frame every** counted the parts of a video that you skipped, and seconds in which only sound was loaded. The chart no longer begins at −00:00:00.
+- Fixed: a short wait before a browser video began to play counted as a stall.
+- The browser button reads videos that a page loads as one file. The app opens a copy, and deletes it when you close it. Tried with test pages so far.
+- When you click the browser button on a page without a video the app can find, the app says so. It used to do nothing.
+- After a click on the browser button, a recorded video also goes on where it was when the page loads it slowly.
+- Fixed: the Info panel showed a wrong frame rate for some browser videos, such as 58.824 for a Twitch stream of 60. The app now measures it over several seconds, and says when it varies.
+- New **Settings** window, with ⌘,: the scale, picture limits and loudness standard, the alarm times and required data, and the network for multicast. The menus and panels where you find them today stay.
+- Choose the folder for recordings under **Settings > Recording**.
+- Resizing is smooth: the gaps between panels follow the pointer, and the window’s edges take less than half the time for each step. A gap is also easier to take hold of.
+- Put your views in the order you like: drag a name in the toolbar, or choose **View > Move View Left** or **Move View Right**.
+- New toolbar in one row, so the panels are 24 points taller. The name of what is open stands at the left: click it to open something else or a recent file. The four buttons for opening and the one for the second display are gone, their commands are in the menus **File** and **Window**.
+- Each view shows a small map of its panels in the toolbar: white for the picture, gray for scopes, teal for sound and blue for streams. The pictures of the layouts have the same colors.
+- The **Info** panel opens below the toolbar, so the views and buttons there stay in place. It used to push them aside. The app now remembers how wide you make it.
+- Fixed: a second click on **Layout**, on the options of a panel or on a lamp closed its small window and opened it again. It now stays closed.
+- Fixed: after you moved around in a browser video, the picture could stand still for many seconds while the browser played on. The app had dropped parts that the browser still had and didn’t load again. Tried with a test page in Chrome so far.
+- Fixed: Space often didn’t play or pause after a click on a value in the **Info** panel or in the **Filter** field. It now works in every window with panels, whatever you clicked last, except while you type.
+- Fixed: while a browser video waited for data, Space and the pause button told it to play instead of to pause.
+- Fixed: the bar between a still and the live picture lagged behind the pointer. It now follows at once.
+- Fixed: the box with a pixel’s values stood still while you dragged on the picture to measure a part of it.
+- **Playback > Reset Measurements**, or ⌃R, starts loudness, peaks, averages, the bit rate of a stream and everything else that adds up over again, while the video plays on.
+- Long videos from a browser take up a good third less memory.
+- The label beside a panel’s name, such as the size of the picture, stays when you point at the panel. **+** and **×** now come after it.
+
 ## 0.13
 
 - Notices a **black picture**, a **frozen picture** and **silence** that last 10 seconds, with a lamp, a row in the Event Log and a mark in Multiview. Right-click the Event Log to change the time or turn it off.
